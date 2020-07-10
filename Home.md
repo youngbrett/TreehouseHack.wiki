@@ -50,3 +50,35 @@ Other notes on what we're doing:
 ### 2. Standardize on 2 x 4's.
 ### 3. Use eccentric tree clamps (similar to Ellis Shores, but for trees) so we don't drill into trees.
 ### 4. Use a combo of dowels and carriage bolts for connections.
+
+## Current Team Members (alphabetical order)
+
+### Mercedes Carriquiry
+### Taylor Cupp
+### Todd Elkins
+### Tim Lindfeldt
+### Jake Olsen
+### Aleks Raku
+### Travis Voss
+### Brett Young
+
+## How You Can Help!
+
+You can help in the following ways:
+
+### 1.  Get a hold of us and tell us what you can do!  
+### 2.  Check back and see our requests for help on specific tasks.
+### 3.  Build a tree house!
+### 4.  Help others make tree houses!  Use our product definition to make parts, which others can use to build a tree house in your community.
+
+
+
+
+
+
+
+
+
+
+
+
