@@ -51,6 +51,8 @@ Other notes on what we're doing:
 ### 3. Use eccentric tree clamps (similar to Ellis Shores, but for trees) so we don't drill into trees.
 ### 4. Use a combo of dowels and carriage bolts for connections.
 
+![Eccentric Tree Clamp - Mockup 1](https://github.com/youngbrett/TreehouseHack/blob/master/media/tree%20clamp%20-%20v1.jpg?raw=true)
+
 ## Current Team Members (alphabetical order)
 
 > ### Mercedes Carriquiry
