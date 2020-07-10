@@ -1,4 +1,4 @@
-# Welcome to the TreehouseHack wiki!
+# Welcome to the TreehouseHack Wiki!
 
 This repository is for code generated for the 2020 AEC Online Hackathon.  This page provides an overview of the project with objectives. For backgrounbd info, you can learn more about the AEC Hackathon at [HackAEC.com](HackAEC.com) and [AECHackathon.com](AECHackathon.com).
 
