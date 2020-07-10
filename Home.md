@@ -67,7 +67,7 @@ Other notes on what we're doing:
 You can help in the following ways:
 
 ### 1.  Get a hold of us and tell us what you can do!  
-### 2.  Check back and see our requests for help on specific tasks.
+### 2.  Check back and see our requests for help on specific tasks.  [We have a list of broad categories here](https://github.com/youngbrett/TreehouseHack/wiki/How-You-Can-Help!) but will list specific working groups soon.
 ### 3.  Build a tree house!
 ### 4.  Help others make tree houses!  Use our product definition to make parts, which others can use to build a tree house in your community.
 
