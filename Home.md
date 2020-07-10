@@ -53,14 +53,14 @@ Other notes on what we're doing:
 
 ## Current Team Members (alphabetical order)
 
-### Mercedes Carriquiry
-### Taylor Cupp
-### Todd Elkins
-### Tim Lindfeldt
-### Jake Olsen
-### Aleks Raku
-### Travis Voss
-### Brett Young
+> ### Mercedes Carriquiry
+> ### Taylor Cupp
+> ### Todd Elkins
+> ### Tim Lindfeldt
+> ### Jake Olsen
+> ### Aleks Raku
+> ### Travis Voss
+> ### Brett Young
 
 ## How You Can Help!
 
