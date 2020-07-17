@@ -54,13 +54,20 @@ Other notes on what we're doing:
 ![Eccentric Tree Clamp - Mockup 1](https://github.com/youngbrett/TreehouseHack/blob/master/media/tree%20clamp%20-%20v1.jpg?raw=true)
 
 ## Current Team Members (alphabetical order)
+> ### Gastón Balparda Corsi
 > ### Shuai Cao
 > ### Mercedes Carriquiry
+> ### Ping-Hsiang Chen
 > ### Taylor Cupp
 > ### Todd Elkins
+> ### Luke Gehron
+> ### Maria Laguarda-Mallo
 > ### Tim Lindfeldt
+> ### Neerav Mehta
+> ### Justin Miller
 > ### Jake Olsen
 > ### Aleks Raku
+> ### Victor Varela
 > ### Travis Voss
 > ### Brett Young
 
